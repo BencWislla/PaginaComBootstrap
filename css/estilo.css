@@ -1,5 +1,9 @@
 img{
-  height: 25rem;
-  width: 25rem;
+  height: 20rem;
+  width: 100%;
 }
 
+#imagem{
+  height: 11rem;
+  width: 100%;
+}
